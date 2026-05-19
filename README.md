@@ -1,5 +1,5 @@
- Facial Emotion Recognition (CNN)
- Overview
+## Facial Emotion Recognition (CNN)
+# Overview
 
 This project implements a Facial Emotion Recognition (FER) system using a Convolutional Neural Network (CNN) trained on the FER-2013 dataset. It can detect human emotions from images and in real-time using a webcam.
 
