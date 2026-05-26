@@ -90,8 +90,6 @@ Used for:
 
 ## Project Structure
 
-## Project Structure
-
 ```text
 ├── README.md
 ├── Sad_test.png
